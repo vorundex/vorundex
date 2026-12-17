@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="512" height="512" role="img" aria-label="Vorundex (VRX) logo">
+  <title>Vorundex (VRX)</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18523A"/>
+      <stop offset="1" stop-color="#07241A"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0BE6E"/>
+      <stop offset="1" stop-color="#D68C3E"/>
+    </linearGradient>
+    <clipPath id="hexclip"><polygon points="512,30.7 928.8,271.4 928.8,752.6 512,993.3 95.2,752.6 95.2,271.4"/></clipPath>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <!-- outer rim -->
+  <polygon points="512,37.9 922.5,274.9 922.5,749.1 512,986.1 101.5,749.1 101.5,274.9" fill="#18523A" stroke="#04140E" stroke-width="20" stroke-linejoin="round"/>
+  <g clip-path="url(#hexclip)">
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <!-- facets -->
+    <g>
+      <polygon points="512,512 512,30.7 928.8,271.4" fill="#FFFFFF" fill-opacity="0.055"/>
+      <polygon points="512,512 928.8,271.4 928.8,752.6" fill="#000000" fill-opacity="0.15"/>
+      <polygon points="512,512 928.8,752.6 512,993.3" fill="#FFFFFF" fill-opacity="0.055"/>
+      <polygon points="512,512 512,993.3 95.2,752.6" fill="#000000" fill-opacity="0.15"/>
+      <polygon points="512,512 95.2,752.6 95.2,271.4" fill="#FFFFFF" fill-opacity="0.055"/>
+      <polygon points="512,512 95.2,271.4 512,30.7" fill="#000000" fill-opacity="0.15"/>
+    </g>
+    <!-- inner copper frame -->
+    <polygon points="512,78.8 887.1,295.4 887.1,728.6 512,945.2 136.9,728.6 136.9,295.4" fill="none" stroke="#C97A3D" stroke-width="12" stroke-linejoin="round"/>
+    <!-- shadow -->
+    <g transform="translate(14,14)" fill="#000000" fill-opacity="0.43" filter="url(#sh)">
+      <polygon points="262,262 392,262 512,640 512,792"/>
+      <polygon points="762,262 632,262 512,640 512,792"/>
+    </g>
+    <!-- V blades -->
+    <polygon points="762,262 632,262 512,640 512,792" fill="#C97A3D"/>
+    <polygon points="262,262 392,262 512,640 512,792" fill="url(#amber)"/>
+    <line x1="392" y1="262" x2="512" y2="640" stroke="#F7E2B4" stroke-opacity="0.78" stroke-width="7"/>
+    <line x1="512" y1="640" x2="512" y2="792" stroke="#78401C" stroke-opacity="0.86" stroke-width="4"/>
+    <!-- top diamond -->
+    <polygon points="512,134 528,150 512,166 496,150" fill="#C97A3D"/>
+  </g>
+</svg>
